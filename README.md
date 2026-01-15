@@ -39,15 +39,7 @@ Built using the **Django Framework**, this system bridges the communication gap 
 * **Tools:** VS Code, Git
 
 ## Outcomes
-
-| **Login & Security** | **Administrative Control** |
-| :---: | :---: |
-| ![Login Page](Outcome/Login_Dashboard.jpeg) | ![Admin Dashboard](Outcome/Administrative_Dashboard.jpeg) |
-| **Secure Login Interface** | **Admin Dashboard (HOD View)** |
-
-<br>
-
-| **Faculty Management** | **Student Portal** |
-| :---: | :---: |
-| ![Staff Panel](Outcome/Staff_Panel.jpeg) | ![Student Homepage](Outcome/Student_Homepage.jpeg) |
-| **Staff Panel (Attendance & Results)** | **Student Dashboard (Performance Tracking)** |
+![Student_Homepage](https://github.com/user-attachments/assets/41e13153-cb25-469a-90d5-a553eb16874e)
+![Staff_Panel](https://github.com/user-attachments/assets/5ff1406b-3328-4b85-afbf-7628c979214c)
+![Login_Dashboard](https://github.com/user-attachments/assets/c20880f9-7edf-438b-a922-57b1fb406ab4)
+![Administrative_Dashboard](https://github.com/user-attachments/assets/6df4ff16-7c12-460e-9d35-701f910d1f27)
